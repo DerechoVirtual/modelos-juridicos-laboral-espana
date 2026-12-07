@@ -1,9 +1,9 @@
 ---
 name: indice
-description: "Índice de los 37 formularios de seguridad social y accidentes de trabajo (incapacidad permanente, accidente de trabajo, cese de actividad, jubilación, ingreso mínimo vital). Úsala cuando el usuario pida un escrito de esta materia y no esté claro qué formulario usar: elige la skill del formulario adecuado. Requiere Jurisprudenciator."
+description: "Índice de los 26 formularios (parte 1 de 2) de seguridad social y accidentes de trabajo (incapacidad permanente, accidente de trabajo, cese de actividad, jubilación, ingreso mínimo vital). Úsala cuando el usuario pida un escrito de esta materia y no esté claro qué formulario usar: elige la skill del formulario adecuado. Requiere Jurisprudenciator."
 ---
 
-# Seguridad Social y accidentes de trabajo: índice de formularios
+# Seguridad Social y accidentes de trabajo: índice de formularios (parte 1 de 2)
 
 ## Paso 0: Jurisprudenciator en esta skill (obligatorio)
 
@@ -28,6 +28,8 @@ Cita solo lo que devuelva Jurisprudenciator (artículo vigente, ECLI o ROJ, dato
 ## Cómo elegir
 
 Busca por tipo de documento y título. Cada formulario es una skill de este plugin (`/modelos-seguridad-social-espana:<skill>`). Si dudas entre dos, elige el más reciente o el que mejor encaje con los hechos y dilo; si la petición es ambigua, propón al usuario los dos o tres formularios que mejor encajan y pregúntale cuál quiere. Las reglas del tema están en `marco.md`.
+
+**Este plugin es la parte 1 de 2** de «Incapacidad, jubilación y accidentes de trabajo · España». Aquí están: Cartas y comunicaciones a la plantilla, Demandas, papeletas y reclamaciones previas. Si el formulario que se necesita no aparece en este índice, está en otra parte: `modelos-seguridad-social-espana-parte-2` (Recursos, Escritos y solicitudes, Documentos, certificados y modelos oficiales, Otros). En ese caso, dilo al usuario y pídele que active o instale esa parte; no improvises el escrito sin su formulario.
 
 ## Cómo usar el formulario elegido
 
@@ -68,34 +70,3 @@ Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (pued
 | 409 | Autónomo: demanda de prestación económica por incapacidad | 2015 | `autonomo-demanda-prestacion-economica-incapacidad-409` |
 | 410 | Gastos médicos por asistencia urgente y vital: demanda de reintegro (modelo 1) | 2015 | `gastos-medicos-asistencia-urgente-vital-demanda-410` |
 | 202 (Procesal) | Prestaciones de la Seguridad Social: demanda de reconocimiento | 2020 | `prestaciones-seguridad-social-demanda-reconocimiento-p202` |
-
-## Recursos (2)
-
-| Nº | Formulario | Año | Skill |
-|---|---|---|---|
-| 166 | Suplicación para elevar la incapacidad permanente de parcial a total | 2021 | `suplicacion-elevar-incapacidad-permanente-parcial-total-166` |
-| 167 | Suplicación para elevar la incapacidad permanente de total a absoluta | 2021 | `suplicacion-elevar-incapacidad-permanente-total-absoluta-167` |
-
-## Escritos y solicitudes (3)
-
-| Nº | Formulario | Año | Skill |
-|---|---|---|---|
-| 15 | Pedir suspensión del contrato por incendios forestales | 2026 | `pedir-suspension-contrato-incendios-forestales-15` |
-| 218 | Pedir cambio de puesto por embarazo o lactancia | 2019 | `pedir-cambio-puesto-embarazo-lactancia-218` |
-| 384 | Certificación negativa de descubiertos de la subcontratista: solicitud a la Tesorería | 2003 | `certificacion-negativa-descubiertos-subcontratista-384` |
-
-## Documentos, certificados y modelos oficiales (5)
-
-| Nº | Formulario | Año | Skill |
-|---|---|---|---|
-| 6 | Certificado del club deportivo sobre periodos de actividad como deportista profesional | 2026 | `certificado-club-deportivo-sobre-periodos-actividad-como-6` |
-| 7 | Certificado de ministro de culto evangélico y tiempo de actividad en España | 2026 | `certificado-ministro-culto-evangelico-tiempo-actividad-7` |
-| 8 | Certificado de la federación deportiva sobre periodos de actividad como deportista profesional | 2026 | `certificado-federacion-deportiva-sobre-periodos-8` |
-| 256 | Convenios bilaterales de Seguridad Social de España con otros países | 2018 | `convenios-bilaterales-seguridad-social-espana-otros-256` |
-| 355 | Aptitud tras el reconocimiento médico: declaración | 2013 | `aptitud-tras-reconocimiento-medico-declaracion-355` |
-
-## Otros (1)
-
-| Nº | Formulario | Año | Skill |
-|---|---|---|---|
-| 13 | Respuesta de la empresa a suspensión o permiso por fallecimiento en incendios forestales | 2026 | `respuesta-empresa-suspension-permiso-fallecimiento-13` |

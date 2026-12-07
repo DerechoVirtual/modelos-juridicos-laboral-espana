@@ -1,12 +1,12 @@
 {
   "name": "modelos-seguridad-social-espana",
-  "version": "1.0.0",
-  "description": "Seguridad Social y accidentes de trabajo: 37 formularios revisados el 17-11-2026, cada uno convertido en una skill que lo rellena paso a paso (incapacidad permanente, accidente de trabajo, cese de actividad, jubilación, ingreso mínimo vital). Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+  "version": "1.1.0",
+  "description": "Seguridad Social y accidentes de trabajo: 26 formularios revisados el 17-11-2026, cada uno convertido en una skill que lo rellena paso a paso (incapacidad permanente, accidente de trabajo, cese de actividad, jubilación, ingreso mínimo vital). Parte 1 de 2: cartas y comunicaciones a la plantilla, demandas, papeletas y reclamaciones previas. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
   "author": {
     "name": "Derecho Virtual",
     "url": "https://jurisprudenciator.lexiaipro.org"
   },
-  "displayName": "Incapacidad, jubilación y accidentes de trabajo · España",
+  "displayName": "Incapacidad, jubilación y accidentes de trabajo (parte 1 de 2) · España",
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://jurisprudenciator.lexiaipro.org/politica-de-privacidad",
   "supportUrl": "https://jurisprudenciator.lexiaipro.org/incidencias",

@@ -1,9 +1,9 @@
 ---
 name: indice
-description: "Índice de los 55 formularios de inspección de trabajo y sanciones (actas de infracción, alegaciones, recurso de alzada, requerimientos, LISOS, RD 928/1998). Úsala cuando el usuario pida un escrito de esta materia y no esté claro qué formulario usar: elige la skill del formulario adecuado. Requiere Jurisprudenciator."
+description: "Índice de los 16 formularios (parte 1 de 3) de inspección de trabajo y sanciones (actas de infracción, alegaciones, recurso de alzada, requerimientos, LISOS, RD 928/1998). Úsala cuando el usuario pida un escrito de esta materia y no esté claro qué formulario usar: elige la skill del formulario adecuado. Requiere Jurisprudenciator."
 ---
 
-# Inspección de Trabajo y sanciones: índice de formularios
+# Inspección de Trabajo y sanciones: índice de formularios (parte 1 de 3)
 
 ## Paso 0: Jurisprudenciator en esta skill (obligatorio)
 
@@ -30,6 +30,8 @@ Cita solo lo que devuelva Jurisprudenciator (artículo vigente, ECLI o ROJ, dato
 
 Busca por tipo de documento y título. Cada formulario es una skill de este plugin (`/modelos-inspeccion-de-trabajo-espana:<skill>`). Si dudas entre dos, elige el más reciente o el que mejor encaje con los hechos y dilo; si la petición es ambigua, propón al usuario los dos o tres formularios que mejor encajan y pregúntale cuál quiere. Las reglas del tema están en `marco.md`.
 
+**Este plugin es la parte 1 de 3** de «Alegaciones y recursos ante la Inspección de Trabajo · España». Aquí están: Demandas, papeletas y reclamaciones previas, Recursos (parte). Si el formulario que se necesita no aparece en este índice, está en otra parte: `modelos-inspeccion-de-trabajo-espana-parte-2` (Recursos (parte), Escritos y solicitudes (parte)); `modelos-inspeccion-de-trabajo-espana-parte-3` (Escritos y solicitudes (parte), Documentos, certificados y modelos oficiales). En ese caso, dilo al usuario y pídele que active o instale esa parte; no improvises el escrito sin su formulario.
+
 ## Cómo usar el formulario elegido
 
 Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (puede pasar cuando hay muchas skills instaladas), lee directamente su fichero `SKILL.md`: está en `skills/<skill>/SKILL.md` dentro de este plugin, en la carpeta hermana de la de esta skill `indice` (`../<skill>/SKILL.md`). Síguelo igual que si la hubieras invocado, con el «Texto del formulario» que lleva al final y el `marco.md` de esta skill `indice`.
@@ -40,7 +42,7 @@ Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (pued
 |---|---|---|---|
 | 345 | Impugnar la sanción de Seguridad Social a un empresario: demanda | 2013 | `impugnar-sancion-seguridad-social-empresario-demanda-345` |
 
-## Recursos (23)
+## Recursos (15)
 
 | Nº | Formulario | Año | Skill |
 |---|---|---|---|
@@ -59,52 +61,3 @@ Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (pued
 | 282 | Alzada contra sanción a empresas de inserción | 2017 | `alzada-contra-sancion-empresas-insercion-282` |
 | 285 | Alzada contra sanción a empresas de trabajo temporal | 2017 | `alzada-contra-sancion-empresas-trabajo-temporal-285` |
 | 286 | Alzada contra sanción a empresas usuarias | 2017 | `alzada-contra-sancion-empresas-usuarias-286` |
-| 287 | Alzada contra sanción a trabajadores | 2017 | `alzada-contra-sancion-trabajadores-287` |
-| 291 | Alzada contra sanción en materia de empleo y fomento del empleo | 2017 | `alzada-contra-sancion-materia-empleo-fomento-empleo-291` |
-| 293 | Alzada contra sanción de la Inspección por prevención de riesgos | 2017 | `alzada-contra-sancion-inspeccion-prevencion-riesgos-293` |
-| 295 | Alzada contra sanción por actividad transnacional de empresas de trabajo temporal | 2017 | `alzada-contra-sancion-actividad-transnacional-empresas-295` |
-| 297 | Alzada contra sanción por incumplir las normas sobre desplazamiento de trabajadores a España | 2017 | `alzada-contra-sancion-incumplir-normas-sobre-297` |
-| 298 | Alzada contra sanción por información y consulta en sociedades anónimas y cooperativas europeas | 2017 | `alzada-contra-sancion-informacion-consulta-sociedades-298` |
-| 301 | Alzada contra sanción por información y consulta en empresas y grupos de dimensión comunitaria | 2017 | `alzada-contra-sancion-informacion-consulta-empresas-301` |
-| 305 | Alzada contra sanción en materia de relaciones laborales individuales y colectivas | 2017 | `alzada-contra-sancion-materia-relaciones-laborales-305` |
-
-## Escritos y solicitudes (28)
-
-| Nº | Formulario | Año | Skill |
-|---|---|---|---|
-| 30 | Pedir ampliación del plazo del requerimiento de la Inspección de Trabajo | 2024 | `pedir-ampliacion-plazo-requerimiento-inspeccion-trabajo-30` |
-| 152 | Reconocer la responsabilidad y pagar voluntariamente la sanción de la Inspección | 2021 | `reconocer-responsabilidad-pagar-voluntariamente-sancion-152` |
-| 221 | Autorización para representar ante la Inspección de Trabajo | 2019 | `autorizacion-representar-ante-inspeccion-trabajo-221` |
-| 261 | Caducidad de las actuaciones de comprobación de la Inspección: alegaciones | 2017 | `caducidad-actuaciones-comprobacion-inspeccion-261` |
-| 262 | Prescripción de infracciones: alegaciones | 2017 | `prescripcion-infracciones-alegaciones-262` |
-| 266 | Concurrencia de sanciones: alegaciones | 2017 | `concurrencia-sanciones-alegaciones-266` |
-| 272 | Alegaciones al acta de infracción de movimientos migratorios | 2017 | `alegaciones-acta-infraccion-movimientos-migratorios-272` |
-| 273 | Alegaciones al acta de infracción de empresas colaboradoras en la gestión de la Seguridad Social | 2017 | `alegaciones-acta-infraccion-empresas-colaboradoras-273` |
-| 274 | Alegaciones al acta de infracción muy grave por autorización de trabajo de extranjeros | 2017 | `alegaciones-acta-infraccion-muy-grave-autorizacion-274` |
-| 275 | Alegaciones al acta de infracción en materia de cooperativas | 2017 | `alegaciones-acta-infraccion-materia-cooperativas-275` |
-| 276 | Alegaciones al acta de infracción por obstrucción a la labor inspectora | 2017 | `alegaciones-acta-infraccion-obstruccion-labor-inspectora-276` |
-| 279 | Alegaciones al acta de infracción de Seguridad Social (trabajadores, beneficiarios y solicitantes) | 2017 | `alegaciones-acta-infraccion-seguridad-social-279` |
-| 280 | Alegaciones al acta de infracción de las Mutuas de AT y EP | 2017 | `alegaciones-acta-infraccion-mutuas-at-ep-280` |
-| 283 | Alegaciones al acta de Seguridad Social (empresarios, entidades de formación y autónomos) | 2017 | `alegaciones-acta-seguridad-social-empresarios-entidades-283` |
-| 284 | Alegaciones al acta de infracción de empresas de inserción | 2017 | `alegaciones-acta-infraccion-empresas-insercion-284` |
-| 288 | Alegaciones al acta de infracción de empresas usuarias | 2017 | `alegaciones-acta-infraccion-empresas-usuarias-288` |
-| 289 | Alegaciones al acta de infracción de trabajadores | 2017 | `alegaciones-acta-infraccion-trabajadores-289` |
-| 290 | Alegaciones al acta de infracción de empresas de trabajo temporal | 2017 | `alegaciones-acta-infraccion-empresas-trabajo-temporal-290` |
-| 292 | Alegaciones al acta de infracción en materia de empleo y fomento del empleo | 2017 | `alegaciones-acta-infraccion-materia-empleo-fomento-292` |
-| 294 | Alegaciones al acta de infracción de prevención de riesgos laborales | 2017 | `alegaciones-acta-infraccion-prevencion-riesgos-laborales-294` |
-| 296 | Alegaciones al acta de infracción por actividad transnacional de empresas de trabajo temporal | 2017 | `alegaciones-acta-infraccion-actividad-transnacional-296` |
-| 299 | Alegaciones al acta de infracción por desplazamiento de trabajadores a España | 2017 | `alegaciones-acta-infraccion-desplazamiento-trabajadores-299` |
-| 300 | Alegaciones al acta de infracción por información y consulta en sociedades europeas | 2017 | `alegaciones-acta-infraccion-informacion-consulta-300` |
-| 302 | Alegaciones al acta de infracción por información y consulta en grupos de dimensión comunitaria | 2017 | `alegaciones-acta-infraccion-informacion-consulta-grupos-302` |
-| 306 | Alegaciones al acta de infracción de relaciones laborales individuales y colectivas | 2017 | `alegaciones-acta-infraccion-relaciones-laborales-306` |
-| 358 | Pedir certificado de silencio administrativo | 2017 | `pedir-certificado-silencio-administrativo-358` |
-| 396 | Caducidad de las actuaciones previas de la ITSS: declaración | 2015 | `caducidad-actuaciones-previas-itss-declaracion-396` |
-| 399 | Alegaciones negando la relación laboral y pidiendo comunicación de oficio (art. 151 LJS) | 2012 | `alegaciones-negando-relacion-laboral-pidiendo-399` |
-
-## Documentos, certificados y modelos oficiales (3)
-
-| Nº | Formulario | Año | Skill |
-|---|---|---|---|
-| 393 | Citación oficial del Inspector de Trabajo y Seguridad Social | 2015 | `citacion-oficial-inspector-trabajo-seguridad-social-393` |
-| 394 | Citación oficial del Subinspector Laboral de Empleo y Seguridad Social | 2015 | `citacion-oficial-subinspector-laboral-empleo-seguridad-394` |
-| 395 | Requerimiento normalizado de la ITSS | 2015 | `requerimiento-normalizado-itss-395` |

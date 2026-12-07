@@ -1,12 +1,12 @@
 {
   "name": "modelos-inspeccion-de-trabajo-espana",
-  "version": "1.0.0",
-  "description": "Inspección de Trabajo y sanciones: 55 formularios revisados el 17-11-2026, cada uno convertido en una skill que lo rellena paso a paso (actas de infracción, alegaciones, recurso de alzada, requerimientos, LISOS, RD 928/1998). Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+  "version": "1.1.0",
+  "description": "Inspección de Trabajo y sanciones: 16 formularios revisados el 17-11-2026, cada uno convertido en una skill que lo rellena paso a paso (actas de infracción, alegaciones, recurso de alzada, requerimientos, LISOS, RD 928/1998). Parte 1 de 3: demandas, papeletas y reclamaciones previas, recursos (parte). Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
   "author": {
     "name": "Derecho Virtual",
     "url": "https://jurisprudenciator.lexiaipro.org"
   },
-  "displayName": "Alegaciones y recursos ante la Inspección de Trabajo · España",
+  "displayName": "Alegaciones y recursos ante la Inspección de Trabajo (parte 1 de 3) · España",
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://jurisprudenciator.lexiaipro.org/politica-de-privacidad",
   "supportUrl": "https://jurisprudenciator.lexiaipro.org/incidencias",

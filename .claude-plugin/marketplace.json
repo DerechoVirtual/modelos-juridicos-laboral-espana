@@ -12,8 +12,8 @@
     {
       "name": "modelos-contratos-de-trabajo-espana",
       "source": "./plugins/modelos-contratos-de-trabajo-espana",
-      "description": "Contratos de trabajo: indefinidos, temporales y formativos · España (84 formularios). Sirve para contratar: contratos indefinidos, temporales y formativos (también los del Plan de Recuperación y versiones en catalán, euskera, gallego, valenciano e inglés), llamamiento y novación de fijos discontinuos, información obligatoria al trabajador (RD 723/2026), ETT y relaciones laborales especiales. Requiere Jurisprudenciator.",
-      "version": "1.0.0",
+      "description": "Contratos de trabajo: indefinidos, temporales y formativos (parte 1 de 6) · España (7 formularios). Sirve para contratar: contratos indefinidos, temporales y formativos (también los del Plan de Recuperación y versiones en catalán, euskera, gallego, valenciano e inglés), llamamiento y novación de fijos discontinuos, información obligatoria al trabajador (RD 723/2026), ETT y relaciones laborales especiales. Requiere Jurisprudenciator.",
+      "version": "1.1.0",
       "category": "legal",
       "keywords": [
         "jurisprudenciator",
@@ -57,8 +57,8 @@
     {
       "name": "modelos-ere-y-erte-espana",
       "source": "./plugins/modelos-ere-y-erte-espana",
-      "description": "ERE, ERTE y Mecanismo RED · España (36 formularios). Sirve para reestructuraciones: despido colectivo con su periodo de consultas, comisión negociadora, ERTE por causas ETOP o por fuerza mayor, Mecanismo RED y comunicaciones a la autoridad laboral. Requiere Jurisprudenciator.",
-      "version": "1.0.0",
+      "description": "ERE, ERTE y Mecanismo RED (parte 1 de 2) · España (17 formularios). Sirve para reestructuraciones: despido colectivo con su periodo de consultas, comisión negociadora, ERTE por causas ETOP o por fuerza mayor, Mecanismo RED y comunicaciones a la autoridad laboral. Requiere Jurisprudenciator.",
+      "version": "1.1.0",
       "category": "legal",
       "keywords": [
         "jurisprudenciator",
@@ -72,8 +72,8 @@
     {
       "name": "modelos-inspeccion-de-trabajo-espana",
       "source": "./plugins/modelos-inspeccion-de-trabajo-espana",
-      "description": "Alegaciones y recursos ante la Inspección de Trabajo · España (55 formularios). Sirve para defenderse en las actuaciones de la Inspección de Trabajo: alegaciones a las actas de infracción (por materias), recursos de alzada contra las sanciones, caducidad y prescripción, y sanciones de la LISOS con la reducción por pago voluntario. Requiere Jurisprudenciator.",
-      "version": "1.0.0",
+      "description": "Alegaciones y recursos ante la Inspección de Trabajo (parte 1 de 3) · España (16 formularios). Sirve para defenderse en las actuaciones de la Inspección de Trabajo: alegaciones a las actas de infracción (por materias), recursos de alzada contra las sanciones, caducidad y prescripción, y sanciones de la LISOS con la reducción por pago voluntario. Requiere Jurisprudenciator.",
+      "version": "1.1.0",
       "category": "legal",
       "keywords": [
         "jurisprudenciator",
@@ -162,8 +162,8 @@
     {
       "name": "modelos-seguridad-social-espana",
       "source": "./plugins/modelos-seguridad-social-espana",
-      "description": "Incapacidad, jubilación y accidentes de trabajo · España (37 formularios). Sirve para prestaciones y contingencias: demandas de reconocimiento de prestaciones, incapacidad permanente, accidente de trabajo y sus indemnizaciones, jubilación (también parcial), complemento de maternidad, cese de actividad e ingreso mínimo vital. Requiere Jurisprudenciator.",
-      "version": "1.0.0",
+      "description": "Incapacidad, jubilación y accidentes de trabajo (parte 1 de 2) · España (26 formularios). Sirve para prestaciones y contingencias: demandas de reconocimiento de prestaciones, incapacidad permanente, accidente de trabajo y sus indemnizaciones, jubilación (también parcial), complemento de maternidad, cese de actividad e ingreso mínimo vital. Requiere Jurisprudenciator.",
+      "version": "1.1.0",
       "category": "legal",
       "keywords": [
         "jurisprudenciator",

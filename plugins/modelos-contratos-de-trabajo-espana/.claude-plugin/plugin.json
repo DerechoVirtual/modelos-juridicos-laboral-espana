@@ -1,12 +1,12 @@
 {
   "name": "modelos-contratos-de-trabajo-espana",
-  "version": "1.0.0",
-  "description": "Contratación laboral: 84 formularios revisados el 17-11-2026, cada uno convertido en una skill que lo rellena paso a paso (contratos indefinidos, temporales y formativos, fijos discontinuos, información al trabajador, ETT, relaciones especiales). Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+  "version": "1.1.0",
+  "description": "Contratación laboral: 7 formularios revisados el 17-11-2026, cada uno convertido en una skill que lo rellena paso a paso (contratos indefinidos, temporales y formativos, fijos discontinuos, información al trabajador, ETT, relaciones especiales). Parte 1 de 6: contratos, cláusulas y anexos (parte). Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
   "author": {
     "name": "Derecho Virtual",
     "url": "https://jurisprudenciator.lexiaipro.org"
   },
-  "displayName": "Contratos de trabajo: indefinidos, temporales y formativos · España",
+  "displayName": "Contratos de trabajo: indefinidos, temporales y formativos (parte 1 de 6) · España",
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://jurisprudenciator.lexiaipro.org/politica-de-privacidad",
   "supportUrl": "https://jurisprudenciator.lexiaipro.org/incidencias",

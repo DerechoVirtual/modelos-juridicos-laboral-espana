@@ -1,12 +1,12 @@
 {
   "name": "modelos-ere-y-erte-espana",
-  "version": "1.0.0",
-  "description": "Despido colectivo y ERTE: 36 formularios revisados el 17-11-2026, cada uno convertido en una skill que lo rellena paso a paso (periodo de consultas, comisión negociadora, ERTE por causas ETOP y fuerza mayor, Mecanismo RED, autoridad laboral). Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+  "version": "1.1.0",
+  "description": "Despido colectivo y ERTE: 17 formularios revisados el 17-11-2026, cada uno convertido en una skill que lo rellena paso a paso (periodo de consultas, comisión negociadora, ERTE por causas ETOP y fuerza mayor, Mecanismo RED, autoridad laboral). Parte 1 de 2: cartas y comunicaciones a la plantilla. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
   "author": {
     "name": "Derecho Virtual",
     "url": "https://jurisprudenciator.lexiaipro.org"
   },
-  "displayName": "ERE, ERTE y Mecanismo RED · España",
+  "displayName": "ERE, ERTE y Mecanismo RED (parte 1 de 2) · España",
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://jurisprudenciator.lexiaipro.org/politica-de-privacidad",
   "supportUrl": "https://jurisprudenciator.lexiaipro.org/incidencias",

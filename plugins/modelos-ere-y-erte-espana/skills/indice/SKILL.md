@@ -1,9 +1,9 @@
 ---
 name: indice
-description: "Índice de los 36 formularios de despido colectivo y erte (periodo de consultas, comisión negociadora, ERTE por causas ETOP y fuerza mayor, Mecanismo RED, autoridad laboral). Úsala cuando el usuario pida un escrito de esta materia y no esté claro qué formulario usar: elige la skill del formulario adecuado. Requiere Jurisprudenciator."
+description: "Índice de los 17 formularios (parte 1 de 2) de despido colectivo y erte (periodo de consultas, comisión negociadora, ERTE por causas ETOP y fuerza mayor, Mecanismo RED, autoridad laboral). Úsala cuando el usuario pida un escrito de esta materia y no esté claro qué formulario usar: elige la skill del formulario adecuado. Requiere Jurisprudenciator."
 ---
 
-# Despido colectivo y ERTE: índice de formularios
+# Despido colectivo y ERTE: índice de formularios (parte 1 de 2)
 
 ## Paso 0: Jurisprudenciator en esta skill (obligatorio)
 
@@ -31,6 +31,8 @@ Cita solo lo que devuelva Jurisprudenciator (artículo vigente, ECLI o ROJ, dato
 
 Busca por tipo de documento y título. Cada formulario es una skill de este plugin (`/modelos-ere-y-erte-espana:<skill>`). Si dudas entre dos, elige el más reciente o el que mejor encaje con los hechos y dilo; si la petición es ambigua, propón al usuario los dos o tres formularios que mejor encajan y pregúntale cuál quiere. Las reglas del tema están en `marco.md`.
 
+**Este plugin es la parte 1 de 2** de «ERE, ERTE y Mecanismo RED · España». Aquí están: Cartas y comunicaciones a la plantilla. Si el formulario que se necesita no aparece en este índice, está en otra parte: `modelos-ere-y-erte-espana-parte-2` (Demandas, papeletas y reclamaciones previas, Escritos y solicitudes, Actas, acuerdos, planes y protocolos, Documentos, certificados y modelos oficiales). En ese caso, dilo al usuario y pídele que active o instale esa parte; no improvises el escrito sin su formulario.
+
 ## Cómo usar el formulario elegido
 
 Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (puede pasar cuando hay muchas skills instaladas), lee directamente su fichero `SKILL.md`: está en `skills/<skill>/SKILL.md` dentro de este plugin, en la carpeta hermana de la de esta skill `indice` (`../<skill>/SKILL.md`). Síguelo igual que si la hubieras invocado, con el «Texto del formulario» que lleva al final y el `marco.md` de esta skill `indice`.
@@ -56,42 +58,3 @@ Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (pued
 | 335 | ERTE por ETOP: suspensión o reducción de jornada comunicada al trabajador | 2017 | `erte-etop-suspension-reduccion-jornada-comunicada-335` |
 | 420 | Despido colectivo: inicio del periodo de consultas comunicado a la autoridad laboral | 2014 | `despido-colectivo-inicio-periodo-consultas-comunicado-420` |
 | 421 | Reducción de jornada o suspensión de contratos sin representantes: aviso a todos los trabajadores | 2014 | `reduccion-jornada-suspension-contratos-sin-421` |
-
-## Demandas, papeletas y reclamaciones previas (7)
-
-| Nº | Formulario | Año | Skill |
-|---|---|---|---|
-| 179 | Demanda contra la denegación de ERTE por fuerza mayor temporal o Mecanismo RED | 2020 | `demanda-contra-denegacion-erte-fuerza-mayor-temporal-179` |
-| 249 | Despido colectivo por fuerza mayor sin resolución administrativa: demanda | 2012 | `despido-colectivo-fuerza-mayor-sin-resolucion-249` |
-| 375 | Despido colectivo en grupo mercantil sin cuentas consolidadas: nulidad por falta de documentación | 2015 | `despido-colectivo-grupo-mercantil-sin-cuentas-375` |
-| 388 | Despido colectivo: demanda de nulidad por falta de documentación | 2015 | `despido-colectivo-demanda-nulidad-falta-documentacion-388` |
-| 389 | Despido colectivo en grupo mercantil con cuentas consolidadas: nulidad por falta de documentación | 2015 | `despido-colectivo-grupo-mercantil-cuentas-consolidadas-389` |
-| 391 | Despido colectivo con acuerdo: demanda de sindicatos que no lo firmaron | 2015 | `despido-colectivo-acuerdo-demanda-sindicatos-no-lo-391` |
-| 392 | Despido colectivo en grupo laboral: nulidad por tramitarse solo en una empresa | 2015 | `despido-colectivo-grupo-laboral-nulidad-tramitarse-solo-392` |
-
-## Escritos y solicitudes (1)
-
-| Nº | Formulario | Año | Skill |
-|---|---|---|---|
-| 64 | Mecanismo RED: petición de la empresa para constituir la comisión negociadora | 2023 | `mecanismo-red-peticion-empresa-constituir-comision-64` |
-
-## Actas, acuerdos, planes y protocolos (8)
-
-| Nº | Formulario | Año | Skill |
-|---|---|---|---|
-| 56 | Mecanismo RED: acta final del periodo de consultas | 2023 | `mecanismo-red-acta-final-periodo-consultas-56` |
-| 59 | Mecanismo RED: acuerdo en el periodo de consultas con la representación de los trabajadores | 2023 | `mecanismo-red-acuerdo-periodo-consultas-representacion-59` |
-| 62 | Mecanismo RED: acta de designación de la comisión ad hoc | 2023 | `mecanismo-red-acta-designacion-comision-ad-hoc-62` |
-| 184 | Despido colectivo: acta de constitución de la comisión negociadora | 2020 | `despido-colectivo-acta-constitucion-comision-negociadora-184` |
-| 193 | ERTE por ETOP: acta de designación de la comisión ad hoc | 2020 | `erte-etop-acta-designacion-comision-ad-hoc-193` |
-| 198 | Calendario del expediente de regulación de empleo | 2020 | `calendario-expediente-regulacion-empleo-198` |
-| 201 | ERTE suspensivo por fuerza mayor temporal: acta de reunión con la representación | 2020 | `erte-suspensivo-fuerza-mayor-temporal-acta-reunion-201` |
-| 418 | Acta de consultas del despido colectivo | 2014 | `acta-consultas-despido-colectivo-418` |
-
-## Documentos, certificados y modelos oficiales (3)
-
-| Nº | Formulario | Año | Skill |
-|---|---|---|---|
-| 192 | Declaración responsable de exención de cuotas en ERTE y Mecanismo RED | 2020 | `declaracion-responsable-exencion-cuotas-erte-mecanismo-192` |
-| 199 | Lista de trabajadores afectados por expedientes de regulación de empleo | 2020 | `lista-trabajadores-afectados-expedientes-regulacion-199` |
-| 419 | Memoria de ejemplo sobre causa productiva en un despido colectivo | 2014 | `memoria-ejemplo-sobre-causa-productiva-despido-colectivo-419` |
